@@ -424,7 +424,7 @@ export default function Home() {
                 <div>
                   <dt>Formación</dt>
                   <dd>
-                    <a href="#certificados">29 certificaciones →</a>
+                    <a href="#certificados">31 certificaciones →</a>
                   </dd>
                 </div>
               </dl>
@@ -474,6 +474,8 @@ export default function Home() {
               { src: "/certificates/IntroduccionPython.webp", title: "Introducción a Python" },
               { src: "/certificates/ProgramacionPython.webp", title: "Programación en Python" },
               { src: "/certificates/MatematicaParaIA.webp", title: "Matemática para IA" },
+              { src: "/certificates/VisualizacionDatosPython.webp", title: "Visualización de datos con Python" },
+              { src: "/certificates/BasesDeDatosMySQL.webp", title: "Bases de Datos en MySQL" },
             ].map((cert, i) => (
               <div
                 key={i}
